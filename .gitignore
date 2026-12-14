@@ -1,0 +1,19 @@
+# Configurações locais do Obsidian
+.obsidian/
+
+# Configurações locais do Android
+local.properties
+.gradle/
+.idea/
+build/
+*.iml
+
+# Credenciais e segredos
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+
+# Arquivos temporários
+*.log
